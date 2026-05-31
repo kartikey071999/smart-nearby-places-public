@@ -50,18 +50,36 @@ cp .env.example .env
 # Edit .env and paste your API key
 ```
 
-### 3. Install & Run
+### 3. Install & Run (Bun-first)
+
+```bash
+bun run setup
+bun install
+bun run dev
+```
+
+Open http://localhost:5173 in your browser.
+
+If you prefer npm:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:5173 in your browser.
+### New to JS from Python?
+
+- Run `bun run help` for a quick command + folder guide
+- Read [`docs/PROJECT_GUIDE.md`](docs/PROJECT_GUIDE.md) for a Python-to-JS project map
 
 ## Project Structure
 
 ```
+docs/
+└── PROJECT_GUIDE.md      # Python-to-JS navigation notes
+scripts/
+├── help.js               # Quick helper output in terminal
+└── setup.js              # Creates .env from .env.example
 src/
 ├── components/
 │   ├── MapView.jsx        # Google Maps with markers

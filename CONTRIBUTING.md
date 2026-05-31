@@ -12,17 +12,19 @@ Thanks for your interest in contributing! Here's how you can help.
    ```
 3. **Install dependencies:**
    ```bash
-   npm install
+   bun install
    ```
 4. **Set up environment:**
    ```bash
-   cp .env.example .env
-   # Add your Google Maps API key to .env
+   bun run setup
+   # Add your Google Maps API key to .env after setup creates it
    ```
 5. **Run the dev server:**
    ```bash
-   npm run dev
+   bun run dev
    ```
+
+If you prefer npm, `npm install`, `cp .env.example .env`, and `npm run dev` still work.
 
 ## How to Contribute
 
@@ -46,7 +48,7 @@ Thanks for your interest in contributing! Here's how you can help.
 2. Make your changes
 3. Run the linter:
    ```bash
-   npm run lint
+   bun run lint
    ```
 4. Commit with a clear message:
    ```bash

@@ -1,0 +1,25 @@
+const lines = [
+  '',
+  'Smart Nearby Places — Developer Helper',
+  '',
+  'Start here:',
+  '  1) bun run setup     # create .env from .env.example (if missing)',
+  '  2) bun install',
+  '  3) bun run dev',
+  '',
+  'Useful commands:',
+  '  bun run lint         # run ESLint',
+  '  bun run build        # production build',
+  '  bun run check        # lint + build',
+  '',
+  'Project map:',
+  '  src/App.jsx                    # main page orchestration',
+  '  src/components/                # presentational UI pieces',
+  '  src/hooks/useUserLocation.js   # browser geolocation hook',
+  '  src/hooks/usePlaces.js         # places fetch/filter logic',
+  '  src/config.js                  # API key + mood configuration',
+  '  docs/PROJECT_GUIDE.md          # Python-to-JS navigation guide',
+  '',
+];
+
+console.log(lines.join('\n'));
